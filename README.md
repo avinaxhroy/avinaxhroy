@@ -1,8 +1,8 @@
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro.png">
-  <source type="image/avif" srcset="assets/intro.avif">
-  <img src="assets/intro.png" width="100%" alt="This is Avinash.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-navy.png">
+  <source type="image/avif" srcset="assets/intro-navy.avif">
+  <img src="assets/intro-navy.png" width="100%" alt="This is Avinash.">
 </picture>
 </p>
 
