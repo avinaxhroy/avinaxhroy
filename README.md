@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-lilac.png">
-  <source type="image/avif" srcset="assets/intro-lilac.avif">
+  <source type="image/avif" srcset="assets/intro-loop.avif">
   <img src="assets/intro-lilac.png" width="100%" alt="This is Avinash.">
 </picture>
 </p>
